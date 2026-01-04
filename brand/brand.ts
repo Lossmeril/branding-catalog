@@ -1,57 +1,71 @@
-export const brand = {
-  name: "Acme Studio",
-  tagline: "Tools for modern teams",
-  description: "Acme Studio brand guidelines for web, print, and product.",
+import { BrandPalette } from "@/types/brandTypes";
 
-  links: {
-    website: "https://example.com",
-    contactEmail: "hello@example.com",
-  },
-
-  logos: [
-    {
-      name: "Primary",
-      src: "/assets/logos/logo-primary.svg",
-      background: "light" as const,
-      fileType: "svg" as const,
-    },
-    {
-      name: "Inverse",
-      src: "/assets/logos/logo-inverse.svg",
-      background: "dark" as const,
-      fileType: "svg" as const,
-    },
-  ],
-
-  colors: {
-    primary: [
-      { name: "Primary / 500", token: "primary-500", value: "#2F6BFF" },
-      { name: "Primary / 700", token: "primary-700", value: "#1E3FAE" },
-    ],
-    neutral: [
-      { name: "Neutral / 0", token: "neutral-0", value: "#FFFFFF" },
-      { name: "Neutral / 900", token: "neutral-900", value: "#0B1220" },
-    ],
-    semantic: [
-      { name: "Success", token: "success", value: "#22C55E" },
-      { name: "Warning", token: "warning", value: "#F59E0B" },
-      { name: "Error", token: "error", value: "#EF4444" },
+export const BrandColors: BrandPalette[] = [
+  {
+    name: "Primary",
+    colors: [
+      {
+        name: "Primary Blue",
+        hex: "#1E3A8A",
+        rgb: "30, 58, 138",
+        cmyk: "78, 58, 0, 46",
+        pantone: "PMS 2747 C",
+        codeToken: "color-primary-blue",
+      },
+      {
+        name: "Primary Light Blue",
+        hex: "#3B82F6",
+        rgb: "59, 130, 246",
+        cmyk: "76, 47, 0, 0",
+        pantone: "PMS 285 C",
+        codeToken: "color-primary-light-blue",
+      },
     ],
   },
-
-  typography: {
-    fontFamily: {
-      sans: "Inter, ui-sans-serif, system-ui",
-      mono: "ui-monospace, SFMono-Regular, Menlo, monospace",
-    },
-    scale: [
-      { name: "Display", size: "48px", lineHeight: "56px", weight: 600 },
-      { name: "H1", size: "36px", lineHeight: "44px", weight: 600 },
-      { name: "H2", size: "28px", lineHeight: "36px", weight: 600 },
-      { name: "Body", size: "16px", lineHeight: "24px", weight: 400 },
-      { name: "Small", size: "14px", lineHeight: "20px", weight: 400 },
+  {
+    name: "Secondary",
+    colors: [
+      {
+        name: "Secondary Green",
+        hex: "#10B981",
+        rgb: "16, 185, 129",
+        cmyk: "91, 0, 65, 27",
+        pantone: "PMS 3395 C",
+        codeToken: "color-secondary-green",
+      },
+      {
+        name: "Secondary Light Green",
+        hex: "#6EE7B7",
+        rgb: "110, 231, 183",
+        cmyk: "52, 0, 21, 0",
+        pantone: "PMS 3375 C",
+        codeToken: "color-secondary-light-green",
+      },
     ],
   },
-} as const;
+];
 
-export type Brand = typeof brand;
+export const BrandGradients = [
+  {
+    name: "Park Kociánka",
+    gradient: {
+      colors: [
+        { hex: "#c2db76", position: "0%" },
+        { hex: "#73c37c", position: "30%" },
+        { hex: "#116f57", position: "86%" },
+        { hex: "#224d46", position: "100%" },
+      ],
+    },
+  },
+  {
+    name: "Západ nad Andrlovým Chlumem",
+    gradient: {
+      colors: [
+        { hex: "#fbb162", position: "0%" },
+        { hex: "#f37053", position: "30%" },
+        { hex: "#ff1b6b", position: "85%" },
+        { hex: "#b31551", position: "100%" },
+      ],
+    },
+  },
+];

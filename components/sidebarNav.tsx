@@ -1,12 +1,7 @@
 // /components/SidebarNav.tsx
 import Link from "next/link";
 
-const nav = [
-  { href: "/", label: "Overview" },
-  { href: "/logos", label: "Logos" },
-  { href: "/colors", label: "Colors" },
-  { href: "/typography", label: "Typography" },
-];
+const nav = [{ href: "/", label: "Overview" }];
 
 export function SidebarNav() {
   return (

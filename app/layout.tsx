@@ -1,11 +1,10 @@
 // /app/layout.tsx
 import "./globals.css";
 import { SidebarNav } from "@/components/sidebarNav";
-import { brand } from "@/brand/brand";
 
 export const metadata = {
-  title: `${brand.name} — Brand Guidelines`,
-  description: brand.description,
+  // title: `${brand.name} — Brand Guidelines`,
+  // description: brand.description,
 };
 
 export default function RootLayout({
@@ -19,8 +18,8 @@ export default function RootLayout({
         <div className="mx-auto max-w-6xl px-4 py-10">
           <header className="mb-8">
             <div className="text-sm text-neutral-500">Brand Guidelines</div>
-            <h1 className="text-2xl font-semibold">{brand.name}</h1>
-            <p className="mt-1 text-neutral-600">{brand.tagline}</p>
+            {/* <h1 className="text-2xl font-semibold">{brand.name}</h1>
+            <p className="mt-1 text-neutral-600">{brand.tagline}</p> */}
           </header>
 
           <div className="grid gap-8 md:grid-cols-[220px_1fr]">

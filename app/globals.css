@@ -3,3 +3,7 @@
 h1 {
   @apply text-3xl font-bold mb-8;
 }
+
+h2 {
+  @apply text-2xl font-semibold mb-6;
+}
