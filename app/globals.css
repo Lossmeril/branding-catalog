@@ -7,3 +7,7 @@ h1 {
 h2 {
   @apply text-2xl font-semibold mb-6;
 }
+
+h3 {
+  @apply text-base mb-3 text-gray-500 uppercase font-bold;
+}

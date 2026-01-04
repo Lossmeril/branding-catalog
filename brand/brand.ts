@@ -47,13 +47,24 @@ export const BrandColors: BrandPalette[] = [
 
 export const BrandGradients = [
   {
-    name: "Park Kociánka",
+    name: "Wolkerovo údolí",
     gradient: {
       colors: [
         { hex: "#c2db76", position: "0%" },
         { hex: "#73c37c", position: "30%" },
         { hex: "#116f57", position: "86%" },
         { hex: "#224d46", position: "100%" },
+      ],
+    },
+  },
+  {
+    name: "Jarní Kociánka",
+    gradient: {
+      colors: [
+        { hex: "#f2f3b8", position: "0%" },
+        { hex: "#d4e171", position: "30%" },
+        { hex: "#8dc63f", position: "75%" },
+        { hex: "#009444", position: "100%" },
       ],
     },
   },
